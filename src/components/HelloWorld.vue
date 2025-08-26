@@ -67,7 +67,6 @@
       <h2>Strength & Dignity</h2>
       <p><i>Each piece is designed and crafted with love and care, embodying 
         strength and dignity, created to reflect His beauty and show His glory.</i></p>
-      
     </div>
     <div class="part5a">
       <img src="@/assets//Images/florist.svg"/>
@@ -82,6 +81,7 @@
         Book an appointment to begin your journey.</i></p>
     </div>
   </div>
+
   <div class="part6">
     <div class="part6a">
       <h1>BISSY &CO</h1>
@@ -93,7 +93,6 @@
         <button type="submit">SIGN UP</button>
       </form>
       </div>
-      
       <div class="social-icons">
         <i class="fab fa-tiktok"></i>
         <i class="fab fa-facebook-f"></i>
@@ -125,7 +124,6 @@
 <script>
 import { Swiper, SwiperSlide } from "swiper/vue";
 import "swiper/css";
-// import "swiper/css/navigation";
 import "swiper/css/pagination";
 import { Pagination } from "swiper/modules";
 import HoverSwap from "./HoverSwap.vue";
@@ -174,7 +172,6 @@ export default {
     };
   },
 };
-
 </script>
 
 <style scoped>
@@ -227,12 +224,6 @@ part1 nav {
   padding: 25px;
 }
 
-.Bname {
-  color: #FFFFF0;
-  font-size: 2.5rem;
-  text-shadow: -1px -1.5px 0 #D1006C;
-}
-
 nav a {
   text-decoration: none;
   color: #FFFFFF;
@@ -257,8 +248,6 @@ nav a:hover {
 }
 
 .endPart {
-  /* display: grid;
-  grid-template-columns: 1fr 1fr; */
   display: flex;
   justify-content: center;
 }
@@ -296,7 +285,6 @@ nav a:hover {
   background-size: cover;
 }
 .part5 {
-  
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
@@ -323,14 +311,12 @@ nav a:hover {
   height: 50vh;
 }
 
-
 .part6 a{
   display: block;
   text-decoration: none;
   color: #FFFFF0;
   margin-bottom: 0.5rem;
   border-bottom: 2px solid transparent;
-  /* transition: border-bottom 0.2s ease; */
 }
 
 .part6 a:hover {
