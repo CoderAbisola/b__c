@@ -33,7 +33,7 @@ export default {
 .hover-container {
   position: relative;
   width: 100%;
-  overflow: hidden;
+  overflow: hidden; /* critical for clean zoom */
   cursor: pointer;
 }
 
@@ -42,7 +42,8 @@ export default {
   width: 100%;
   height: auto;
   display: block;
-  transition: opacity 0.4s ease;
+  transition: opacity 0.4s ease-in-out, transform 0.8s ease-in-out; 
+  transform: scale(1);
 }
 
 .hover-img {
@@ -54,9 +55,11 @@ export default {
 
 .hover-container:hover .hover-img {
   opacity: 1;
+  transform: scale(1.05);
 }
 
 .hover-container:hover .main-img {
   opacity: 0;
+  transform: scale(1.05);
 }
 </style>
