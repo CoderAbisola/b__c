@@ -1,5 +1,6 @@
 <template>
   <div class="nav1">
+<<<<<<< HEAD
     <nav>
       <div class="nav-left1">
         <a href="#">SHOP</a>
@@ -37,6 +38,9 @@
         <a href="#"><img src="@/assets/Images/person.svg" alt="Account" /></a>
       </div>
     </nav>
+=======
+  <AppNavbar />
+>>>>>>> 6803699 (update2)
   </div>
   <div class="announcement">
     <p><i>ORDERS TAKE SEVEN DAYS TO BE PROCESSED</i></p>
@@ -45,7 +49,10 @@
     
     <div class="endPart">
       <button type="submit">Shop this Look</button>
+<<<<<<< HEAD
       <a href="#"></a>
+=======
+>>>>>>> 6803699 (update2)
     </div> 
   </div>
   
@@ -157,10 +164,19 @@ import "swiper/css/pagination";
 import { Pagination } from "swiper/modules";
 import HoverSwap from "./HoverSwap.vue";
 import '@fortawesome/fontawesome-free/css/all.css';
+<<<<<<< HEAD
 
 export default {
   name: "HomePage",
   components: { Swiper, SwiperSlide, HoverSwap },
+=======
+import AppNavbar from './AppNavbar.vue'
+
+
+export default {
+  name: "HomePage",
+  components: { Swiper, SwiperSlide, HoverSwap, AppNavbar },
+>>>>>>> 6803699 (update2)
   setup() {
     // Slides for Swiper
     const slides = [
@@ -253,7 +269,11 @@ export default {
 };
 </script>
 
+<<<<<<< HEAD
 <style scoped>
+=======
+<style>
+>>>>>>> 6803699 (update2)
 *, body {
   margin: 0;
   padding: 0;
@@ -262,7 +282,11 @@ export default {
 
 .announcement {
   background: #FFF5E1;
+<<<<<<< HEAD
   margin-top: 4rem;
+=======
+  margin-top: var(--navbar-height, 4rem);
+>>>>>>> 6803699 (update2)
   text-align: center;
   padding: 0.5rem;
   font-size: 1rem;
@@ -333,7 +357,10 @@ nav a:hover {
   background: none; 
   border: 2px solid transparent; 
   color: #FFFFFF;              
+<<<<<<< HEAD
   /* font-style: italic; */
+=======
+>>>>>>> 6803699 (update2)
   padding: 0 1rem;
   margin-bottom: 3rem;
   cursor: pointer;
@@ -461,13 +488,21 @@ nav a:hover {
 }
 
 @media (max-width: 1024px) {
+<<<<<<< HEAD
   .announcement {
   margin-top: 5rem;
   }
+=======
+  .announcement { margin-top: var(--navbar-height, 5rem); }
+>>>>>>> 6803699 (update2)
   .part1{
     min-height: 60vh;
   }
   .part3 {
+<<<<<<< HEAD
+=======
+    
+>>>>>>> 6803699 (update2)
     min-height: 60vh;
     width: 100%;
   }
@@ -512,9 +547,13 @@ nav a:hover {
 } */
 
 @media (max-width: 480px) {
+<<<<<<< HEAD
   .announcement {
   margin-top: 4rem;
   }
+=======
+  .announcement { margin-top: var(--navbar-height, 4rem); }
+>>>>>>> 6803699 (update2)
   .nav-left1{
     display:none;
   }
