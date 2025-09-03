@@ -11,7 +11,12 @@
     "@fortawesome/fontawesome-free": "^7.0.0",
     "core-js": "^3.8.3",
     "swiper": "^11.2.10",
+<<<<<<< HEAD
     "vue": "^3.2.13"
+=======
+    "vue": "^3.2.13",
+    "vue-router": "^4.5.1"
+>>>>>>> 6803699 (update2)
   },
   "devDependencies": {
     "@babel/core": "^7.12.16",
